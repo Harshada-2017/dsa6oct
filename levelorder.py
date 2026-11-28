@@ -32,14 +32,18 @@ class BST:
     def delete(self,rt,val):
         if rt is None:
             return rt
-        if val<rt.data:
+        
+        
+        if val<rt.data: 
             rt.left=self.delete(rt.left, val)
+            
         elif val>rt.data:
             rt.right=self.delete(rt.right, val)
+            
         else:
-            if rt.left is None:# node with right child only
+            if rt.left is None:# node with left child only
                 return rt.right
-            if rt.right is None:#node with left child only
+            if rt.right is None:#node with right child only
                 return rt.left
             #node has both left and right children
             succ=self.get_successor(rt)
@@ -70,8 +74,7 @@ class BST:
         else:
             self.inorder(rt.left)
             print(rt.data, end=" ")
-            if rt.left is not None or rt.right is not None:
-                self.inorder(rt.right)
+            self.inorder(rt.right)
     
                 
                 
@@ -97,12 +100,12 @@ class BST:
             arr=[]
             cnt=0 # for counting visited node
             level=0
-            arr.append(rt)
+            arr.append(rt)# add root node to the list
             while cnt<len(arr):
                 nodecnt=len(arr)-cnt # no of nodes to be visited
                 print("\n Level",level,"nodes:",end=" ")
                 for i in range(nodecnt):
-                    temp=arr[cnt]
+                    temp=arr[cnt] # temp=100 mhanje index of arr[cnt/1/0]
                     cnt+=1
                     print(temp.data, end=" ")
                     if temp.left:
@@ -111,6 +114,8 @@ class BST:
                        arr.append(temp.right)
                 level+=1       
             print("\nHeight of the tree:",level-1)
+            
+            
     def findminmax(self):
         temp=self.root
         while temp.left:
