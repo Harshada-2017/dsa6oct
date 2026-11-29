@@ -35,7 +35,7 @@ class LinledList:
             if temp.next: # last position
                 temp.next.prev=new_node
             temp.next=new_node 
-            new_node.pre=temp        
+            new_node.prev=temp        
         
             
     def print(self):
@@ -68,7 +68,7 @@ list1.append(Node(85))
 list1.print()
 list1.insert(Node(5),1)
 list1.print()
-list1.insert(Node(55),6)
+list1.insert(Node(55),4)
 list1.print()
 list1.rev_print()
 list1.print()
