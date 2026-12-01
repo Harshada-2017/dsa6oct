@@ -38,7 +38,7 @@ class exam():
                     else:
                         temp=temp.right
         
-        
+         
     def inorder(self,rt):
         if rt is None:
             return rt
@@ -134,5 +134,6 @@ c=b1.total(b1.root)
 avg=s/c
 
 print(avg)
+print(b1.count(b1.root))
         
             
