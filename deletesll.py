@@ -35,7 +35,7 @@ class LinkedList:
         temp=self.head
         if temp.data==value:
             self.head=self.head.next
-            return
+            return# why to check ageet
         while(temp):
             if temp.data==value:
                 break
