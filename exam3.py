@@ -11,7 +11,6 @@ class Stack:
     # Push - Book ticket
     def push(self, ticket):
         newnode = Node(ticket)
-
         newnode.next = self.top
         self.top = newnode
 
@@ -35,11 +34,10 @@ class Stack:
         else:
             print("Cancelled ticket:", self.top.data)
             self.top = self.top.next
-
+            
     # Search ticket
     def search(self, ticket):
         temp = self.top
-
         while temp is not None:
             if temp.data == ticket:
                 print("Ticket found")
@@ -52,7 +50,6 @@ class Stack:
     def count(self):
         temp = self.top
         c = 0
-
         while temp is not None:
             c = c + 1
             temp = temp.next
