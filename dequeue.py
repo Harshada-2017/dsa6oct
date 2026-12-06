@@ -7,7 +7,8 @@ class Node:
         
 class lqueue:
     def __init__(self):
-        self.front=self.rear=None
+        self.front=self.rear=None 
+        
     def enqueue(self, new_node):
         if self.rear:
             self.rear.next=new_node
