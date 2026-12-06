@@ -47,6 +47,7 @@ class supermarket:
                 if temp.next==None:
                     print("Product not found")
                     break
+                
     def update(self,val,nqty):
         temp=self.head
         while temp:
