@@ -38,3 +38,22 @@ arr=list(map(int,input("Enter array elements: ").split()))
 result=merge_sort(arr)
 
 print("Sorted array:",result)
+
+def linear(arr,key):
+    for i in range(len(arr)):
+        if arr[i]==key:
+            return i
+
+    return -1
+
+
+arr=list(map(int,input("Enter array elements: ").split()))
+
+key=int(input("Enter element to search: "))
+
+result=linear(arr,key)
+
+if result!=-1:
+    print("Element found at position:",result+1)
+else:
+    print("Not found")
